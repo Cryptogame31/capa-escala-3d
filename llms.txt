@@ -1,0 +1,24 @@
+# Capa & Escala 3D — Medellín, Colombia
+
+> Estudio de impresión 3D en Medellín liderado desde la arquitectura. Especialistas en maquetas arquitectónicas a escala, mockups físicos corporativos (B2B) y objetos de diseño paramétrico.
+
+## Servicios Principales
+- **Diseño y Modelado 3D a Medida:** Equipo de diseñadores propios para modelar desde cero a partir de bocetos, planos AutoCAD o ideas (carcasas, empaques, piezas técnicas y maquetas).
+- **Maquetas Arquitectónicas y Topografías 3D:** Escalas 1:50, 1:100 y 1:200. Conversión y reparación de archivos desde SketchUp (.SKP), Revit (.RVT), Rhino (.3DM) y AutoCAD (.DWG), además de impresión directa desde .STL, .OBJ y .3MF.
+- **Mockups y Merchandising Corporativo B2B:** Prototipos piloto de producto, muestras físicas para constructoras e inmobiliarias, y lotes de 10 a 100+ unidades personalizadas (llaveros con logo en relieve, soportes de escritorio, señalética). Contamos con RUT para cuenta de cobro empresarial.
+- **Diseño Paramétrico y Retail:** Lámparas geométricas, macetas esculturales y organizadores modulares de escritorio.
+
+## Capacidad Técnica
+- **Equipo:** Creality SPARKX i7 Color Combo (volumen 260 × 260 × 255 mm, impresión multicolor automática de hasta 4 colores).
+- **Materiales:** PLA mate, PETG, PLA-CF (fibra de carbono) y TPU.
+
+## Cobertura y Tiempos de Entrega
+- **Ubicación:** Medellín, Antioquia, Colombia.
+- **Cobertura:** Medellín (Laureles, El Poblado, Belén, Robledo, Centro) y Valle de Aburrá (Envigado, Sabaneta, Itagüí, Bello), además de entregas coordinadas en campus universitarios (UPB, UNAL).
+- **Tiempos:** Entrega estándar de 24 a 72 horas y modalidad Express (24h).
+- **Condiciones comerciales:** Anticipo del 50% para iniciar producción y 50% contra entrega.
+
+## Enlaces
+- [Sitio principal](https://capayescala3d.com/)
+- [Cotizador COP en línea](https://capayescala3d.com/#cotizador)
+- [Preguntas Frecuentes](https://capayescala3d.com/#faq)
