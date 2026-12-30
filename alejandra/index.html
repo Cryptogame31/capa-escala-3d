@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¡Felices 20, Alejandra! ✨ Tu Primer Eslabón — Capa &amp; Escala 3D</title>
+  <meta name="description" content="Un regalo de tu familia en tus 20 años: tu estudio Capa &amp; Escala 3D listo para que sueñes en grande y construyas tu camino capa a capa.">
+  <meta name="robots" content="noindex, nofollow">
+
+  <!-- Open Graph para compartir por WhatsApp -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="¡Felices 20, Alejandra! ✨ Tu Primer Eslabón">
+  <meta property="og:description" content="De parte de tu familia: abre tu regalo, mira tu video y descubre tu estudio Capa &amp; Escala 3D listo para conquistar tus sueños.">
+  <meta property="og:image" content="https://cryptogame31.github.io/capa-escala-3d/assets/hero-maqueta.jpg">
+  <meta property="og:url" content="https://cryptogame31.github.io/capa-escala-3d/alejandra/">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="¡Felices 20, Alejandra! ✨ Tu Primer Eslabón">
+  <meta name="twitter:description" content="Tu estudio Capa &amp; Escala 3D y el video sorpresa de tu familia para tus 20 años.">
+  <meta name="twitter:image" content="https://cryptogame31.github.io/capa-escala-3d/assets/hero-maqueta.jpg">
+
+  <!-- Tipografía expresiva: Bricolage Grotesque (Display), Outfit (Body), JetBrains Mono (Badges) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Canvas para confeti dopamínico -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- Fondo atmosférico con gradientes mesh y grano -->
+  <div class="bg-mesh" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+    <div class="grain"></div>
+  </div>
+
+  <!-- Barra superior flotante -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-pill">
+        <span class="pulse-dot"></span>
+        <span>EDICIÓN 20 AÑOS · ALEJANDRA</span>
+      </div>
+      <button id="btn-dopamine" class="btn-spark" type="button" aria-label="Lanzar celebración de confeti">
+        <span>✨ Modo Celebración</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="tag-mono">CAPÍTULO 01 // TU VIDA ADULTA</span>
+            <span class="tag-heart">De tu familia, con todo el amor ❤️</span>
+          </div>
+
+          <h1 class="hero-title">
+            ¡Felices <span class="num-20">20</span>,<br>
+            <span class="gradient-text">Alejandra!</span>
+          </h1>
+
+          <p class="hero-lead">
+            Hoy cumples 20 años y queremos darte algo más que un regalo:
+            <strong>tu primer eslabón</strong> para que sueñes en grande, crees sin miedo
+            y construyas tu propio camino. Bienvenida a tu estudio:
+            <span class="highlight-brand">Capa &amp; Escala 3D</span>.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#video-sorpresa" class="btn-primary">
+              <span>🎬 Ver tu video sorpresa</span>
+            </a>
+            <a href="#tus-enlaces" class="btn-secondary">
+              <span>🚀 Abrir tus 2 plataformas</span>
+            </a>
+          </div>
+
+          <div class="dopamine-ticker" aria-live="polite">
+            <span class="ticker-label">CHISPA DEL DÍA:</span>
+            <span id="affirmation-text" class="ticker-text">Capa a capa se construyen los sueños gigantes.</span>
+            <button id="btn-next-affirmation" class="ticker-btn" type="button" title="Otra dosis de energía">↻</button>
+          </div>
+        </div>
+
+        <!-- Tarjeta 3D interactiva del Primer Eslabón -->
+        <div class="hero-visual reveal" style="--delay: 120ms;">
+          <div class="milestone-card" id="tilt-card">
+            <div class="milestone-glow"></div>
+            <div class="milestone-header">
+              <span class="mono-chip">ESLABÓN #01</span>
+              <span class="year-chip">20 AÑOS</span>
+            </div>
+            <div class="milestone-center">
+              <div class="big-20">20</div>
+              <p class="milestone-quote">
+                “El futuro no se espera,<br>se diseña y se imprime.”
+              </p>
+            </div>
+            <div class="milestone-stats">
+              <div class="stat">
+                <span class="stat-val">∞</span>
+                <span class="stat-lbl">Sueños</span>
+              </div>
+              <div class="stat">
+                <span class="stat-val">100%</span>
+                <span class="stat-lbl">Tuyo</span>
+              </div>
+              <div class="stat">
+                <span class="stat-val">3D</span>
+                <span class="stat-lbl">Sin límites</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE VIDEO (ESPACIO LISTO PARA EL VIDEO) -->
+    <section id="video-sorpresa" class="video-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag-mono">01 // MENSAJE EN MOVIMIENTO</span>
+          <h2>Un video especial de tu familia para ti</h2>
+          <p>Dale play y guarda este momento: es el inicio oficial de tus 20s y de tu proyecto.</p>
+        </div>
+
+        <div class="cinema-frame reveal" style="--delay: 100ms;">
+          <div class="cinema-bar">
+            <div class="cinema-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="cinema-title">PARA_ALEJANDRA_20_ANOS.mp4</span>
+            <span class="cinema-badge">● HD LISTO</span>
+          </div>
+
+          <div class="video-wrapper" id="video-wrapper">
+            <!-- Video real: cuando agregues assets/video-alejandra.mp4 se reproducirá aquí automáticamente -->
+            <video id="ale-video" class="ale-video" controls playsinline preload="metadata" poster="../assets/hero-maqueta.jpg">
+              <source src="../assets/video-alejandra.mp4" type="video/mp4">
+              <source src="video-alejandra.mp4" type="video/mp4">
+              Tu navegador no soporta video HTML5.
+            </video>
+
+            <!-- Placeholder visual mientras se sube el video -->
+            <div class="video-placeholder" id="video-placeholder">
+              <div class="placeholder-icon">🎬</div>
+              <h3>Espacio listo para tu video sorpresa</h3>
+              <p>
+                Este escenario está preparado para el video de cumpleaños de Alejandra.
+                Apenas lo tengamos, quedará aquí listo para darle play con toda la magia.
+              </p>
+              <div class="placeholder-actions">
+                <label class="btn-upload-preview" for="local-video-input">
+                  <span>📂 Probar un video desde tu equipo</span>
+                </label>
+                <input id="local-video-input" type="file" accept="video/*" hidden>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN DE LOS DOS ENLACES PÚBLICOS -->
+    <section id="tus-enlaces" class="links-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag-mono">02 // TUS DOS LLAVES MAESTRAS</span>
+          <h2>Tu estudio ya está vivo en internet</h2>
+          <p>
+            No empiezas desde cero: ya tienes tu vitrina pública para clientes y tu centro de control privado para operar como toda una CEO.
+          </p>
+        </div>
+
+        <div class="links-grid">
+          <!-- Enlace 1: Web Pública -->
+          <article class="portal-card portal-public reveal">
+            <div class="portal-top">
+              <span class="portal-pill pill-cyan">🌐 VITRINA PÚBLICA</span>
+              <span class="portal-index">01</span>
+            </div>
+            <h3>Capa &amp; Escala 3D</h3>
+            <p class="portal-desc">
+              Tu página oficial lista para mostrar al mundo. Incluye cotizador instantáneo en pesos colombianos, servicios de maquetas arquitectónicas, mockups corporativos y botón directo a WhatsApp.
+            </p>
+            <div class="portal-url">
+              <code>https://cryptogame31.github.io/capa-escala-3d/</code>
+            </div>
+            <div class="portal-actions">
+              <a href="https://cryptogame31.github.io/capa-escala-3d/" target="_blank" rel="noopener noreferrer" class="btn-portal btn-portal-cyan">
+                <span>Abrir Web Pública</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Enlace 2: Portal Interno Admin -->
+          <article class="portal-card portal-admin reveal" style="--delay: 120ms;">
+            <div class="portal-top">
+              <span class="portal-pill pill-coral">⚡ PORTAL PRIVADO / ADMIN</span>
+              <span class="portal-index">02</span>
+            </div>
+            <h3>Centro de Operaciones</h3>
+            <p class="portal-desc">
+              Tu cabina de mando interna (privada / noindex). Aquí tienes la calculadora real de costos y márgenes, manual técnico de impresión, checklist legal en Colombia, plantillas y tracker de pedidos.
+            </p>
+            <div class="portal-url">
+              <code>https://cryptogame31.github.io/capa-escala-3d/admin.html</code>
+            </div>
+            <div class="portal-actions">
+              <a href="https://cryptogame31.github.io/capa-escala-3d/admin.html" target="_blank" rel="noopener noreferrer" class="btn-portal btn-portal-coral">
+                <span>Abrir Portal Admin</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN: EL CAMINO / SUEÑA EN GRANDE -->
+    <section class="roadmap-section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="tag-mono">03 // TU PRIMER ESLABÓN</span>
+          <h2>De tus 20 años hacia todo lo que imagines</h2>
+          <p>Cada gran historia empieza con una primera pieza impresa.</p>
+        </div>
+
+        <div class="roadmap-grid">
+          <div class="step-card reveal">
+            <span class="step-num">01</span>
+            <h4>Cree en tu tamaño</h4>
+            <p>A los 20 tienes el tiempo, la energía y el talento para probar, aprender y atreverte en grande.</p>
+          </div>
+          <div class="step-card reveal" style="--delay: 80ms;">
+            <span class="step-num">02</span>
+            <h4>Tu primera venta real</h4>
+            <p>Usa tu web pública y tu cotizador para transformar ideas de clientes en piezas físicas reales.</p>
+          </div>
+          <div class="step-card reveal" style="--delay: 160ms;">
+            <span class="step-num">03</span>
+            <h4>Domina tus números</h4>
+            <p>Con tu portal Admin calculas costos, márgenes y entregas con mentalidad de dueña desde el día uno.</p>
+          </div>
+          <div class="step-card reveal" style="--delay: 240ms;">
+            <span class="step-num">04</span>
+            <h4>Escala sin techo</h4>
+            <p>Esto es solo el primer eslabón. Hoy es un estudio 3D; mañana, hasta donde tú decidas llevarlo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEDICATORIA FINAL INTERACTIVA -->
+    <section class="dedication-section">
+      <div class="container">
+        <div class="dedication-card reveal">
+          <div class="dedication-badge">💌 DE TU FAMILIA</div>
+          <h2>Alejandra, estamos inmensamente orgullosos de ti.</h2>
+          <p>
+            Que estos 20 años sean el despegue de una vida adulta llena de propósito, independencia,
+            creatividad y alegrías enormes. Nunca dudes de lo capaz que eres: nosotros siempre
+            seremos tu barra brava en primera fila.
+          </p>
+          <button id="btn-promise" class="btn-promise" type="button">
+            <span>🥂 ¡Acepto el reto de mis 20s!</span>
+          </button>
+          <p id="promise-counter" class="promise-note">Haz clic para celebrar este comienzo ✨</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>Hecho con amor para <strong>Alejandra</strong> en sus <strong>20 años</strong> · Primer eslabón con <strong>Capa &amp; Escala 3D</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
