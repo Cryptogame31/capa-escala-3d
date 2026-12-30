@@ -132,13 +132,15 @@
   const localVideoInput = document.getElementById('local-video-input');
 
   if (videoEl && placeholderEl) {
-    videoEl.addEventListener('loadeddata', () => {
-      placeholderEl.classList.add('is-hidden');
-    });
+    const hidePlaceholder = () => placeholderEl.classList.add('is-hidden');
 
-    videoEl.addEventListener('canplay', () => {
-      placeholderEl.classList.add('is-hidden');
-    });
+    if (videoEl.readyState >= 1) {
+      hidePlaceholder();
+    }
+
+    videoEl.addEventListener('loadedmetadata', hidePlaceholder);
+    videoEl.addEventListener('loadeddata', hidePlaceholder);
+    videoEl.addEventListener('canplay', hidePlaceholder);
 
     localVideoInput?.addEventListener('change', (e) => {
       const file = e.target.files?.[0];
